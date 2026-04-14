@@ -1,0 +1,20 @@
+/** JustLight Theme - Genealogy menu */
+.wt-genealogy-menu {
+
+    @include media-breakpoint-up(sm) {
+        .nav-link {
+            &.jc-nav-link-active {
+                @include jc-button-gradient-primary();
+            }
+
+            &:hover {
+                background: $jc-secondary;
+            }
+        }
+    }
+
+    @include jc-dropdown-menu-sm {
+        flex-direction: column;
+    }
+
+}

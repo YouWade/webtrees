@@ -1,0 +1,105 @@
+// Bootstrap pre defaults
+
+// Color system
+$primary: $jc-primary;
+$secondary: $jc-secondary;
+$light: $jc-secondary;
+$white: $jc-white;
+$black: $jc-black;
+
+// Options
+$enable-gradients: true;
+$enable-shadows: true;
+
+// Grid and container breakpoints (remove bs-5 xxl variant for screens wider than 1400 px)
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px
+);
+
+$container-max-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 1140px
+);
+
+// Body
+$body-bg: $jc-body-bg;
+$body-color: $jc-body-color;
+
+// Typography
+$font-size-base: $jc-font-size-base;
+
+$h1-font-size: $font-size-base * 2.0;
+$h2-font-size: $font-size-base * 1.8;
+$h3-font-size: $font-size-base * 1.6;
+$h4-font-size: $font-size-base * 1.4;
+$h5-font-size: $font-size-base * 1.2;
+$h6-font-size: $font-size-base;
+
+$text-muted: $jc-text-muted;
+$hr-border-color: $jc-hr-border-color;
+
+// Links
+$link-color: $jc-link-color;
+$link-decoration: none;
+$link-shade-percentage: 30%;
+$link-hover-decoration: underline;
+
+// Components
+$border-color: $jc-border-color;
+
+// Navigation
+$nav-tabs-border-color: $jc-border-color;
+$nav-tabs-link-hover-border-color: $jc-nav-tabs-link-hover-border-color;
+$nav-tabs-link-active-border-color: $jc-nav-tabs-link-active-border-color;
+
+// Dropdown
+$dropdown-bg: $jc-body-bg;
+$dropdown-link-color: $jc-body-color;
+$dropdown-border-color: $jc-border-color;
+$dropdown-link-hover-bg: $jc-secondary;
+
+$dropdown-divider-bg: $jc-dropdown-divider-bg;
+$dropdown-divider-margin-y: .25rem;
+
+$dropdown-link-active-color: $jc-dropdown-link-active-color;
+$dropdown-link-active-bg: $jc-dropdown-link-active-bg;
+$dropdown-link-hover-bg: $jc-secondary;
+$dropdown-link-disabled-color: $jc-dropdown-link-disabled-color;
+
+// Tables
+$table-border-color: $jc-border-color;
+$table-striped-order: even;
+
+// Cards
+$card-border-color: $jc-border-color;
+$card-bg: $jc-card-bg;
+
+// Accordion
+$accordion-padding-y: .5rem;
+
+// Forms
+$input-bg: $jc-input-bg;
+$input-disabled-bg: $jc-input-disabled-bg;
+$input-color: $jc-input-color;
+$input-border-color: $jc-input-border-color;
+$input-group-addon-bg: $jc-input-group-addon-bg;
+$form-check-input-border: 1px solid $jc-input-border-color;
+
+// Modals
+$modal-content-bg: $jc-modal-content-bg;
+
+// Tooltips
+$tooltip-max-width: 250px;
+
+// List groups
+$list-group-bg: $card-bg;
+$list-group-border-color: $table-border-color;
+
+// Badges
+$badge-border-radius: .5rem;

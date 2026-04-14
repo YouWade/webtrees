@@ -1,0 +1,18 @@
+/**
+ * JustLight Theme - Palette JustLight
+ */
+
+@use "sass:color";
+@use "sass:math";
+
+@import "variables";
+
+// Import Bootstrap config first
+@import "bootstrap/config";
+
+@import "gradients";
+@import "mixins";
+
+@import "webtrees/config";
+
+@import "theme/config";

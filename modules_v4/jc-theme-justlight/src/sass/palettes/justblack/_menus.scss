@@ -1,0 +1,23 @@
+/** JustBlack Palette - Menu's */
+.wt-genealogy-menu {
+    .nav-link {
+        &:hover {
+            background: $jc-black;
+            border-radius: .5rem;
+        }
+    }
+}
+
+/** JustBlack Palette - User menu */
+.wt-user-menu {
+
+    .menu-login,
+    .menu-logout {
+
+        .nav-link,
+        .active {
+           @include jc-button-gradient-light;
+       }
+    }
+}
+

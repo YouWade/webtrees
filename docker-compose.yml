@@ -1,0 +1,43 @@
+services:
+  app:
+    image: nathanvaughn/webtrees:latest
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    environment:
+      DB_TYPE: mysql
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_NAME: webtrees
+      DB_USER: webtrees
+      DB_PASS: webtrees_password
+      DB_PREFIX: wt_
+      BASE_URL: "https://6ac2-114-43-206-148.ngrok-free.app"
+      PRETTY_URLS: "TRUE"
+    volumes:
+      - webtrees_data:/var/www/webtrees/data
+      - webtrees_modules:/var/www/webtrees/modules_v4
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: mariadb:11
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root_password
+      MYSQL_DATABASE: webtrees
+      MYSQL_USER: webtrees
+      MYSQL_PASSWORD: webtrees_password
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  db_data:
+  webtrees_data:
+  webtrees_modules:

@@ -1,0 +1,103 @@
+// Theme Colors
+$jc-white: #f9f9f9;
+$jc-orange: #dd6900; // JustBlack original color
+$jc-yellow: #ffc107;
+$jc-yellow-light: #ffffcc;
+
+$jc-primary: darken($jc-orange, 2%);
+$jc-secondary: $jc-gray-300;
+
+$jc-red: $jc-primary;
+
+// Body
+$jc-body-bg: #2e2e2e;
+$jc-body-color: $jc-secondary;
+
+// Usage: main site title (derived from Bootstrap 3)
+$jc-brand-primary: $jc-white;
+$jc-brand-primary-hover: #5e5e5e;
+
+// Theme light-dark scheme
+$jc-theme-lightest: $jc-white;
+$jc-theme-lighter: $jc-gray-100;
+$jc-theme-light: $jc-secondary;
+$jc-theme-medium: $jc-gray-500;
+$jc-theme-medium-dark: lighten($jc-body-bg, 10%);
+$jc-theme-dark: $jc-body-bg;
+$jc-theme-darker: $jc-gray-900;
+
+// Typography
+$jc-text-muted: darken($jc-body-color, 30%);
+
+// Links
+$jc-link-color: $jc-theme-lighter;
+
+// Components
+$jc-border-color: $jc-theme-medium-dark;
+$jc-border-color-accent: $jc-border-color;
+
+// Navigation
+$jc-nav-tabs-muted-bg: $jc-theme-dark;
+$jc-nav-tabs-muted-hover-bg: $jc-theme-darker;
+$jc-nav-tabs-link-hover-border-color: lighten($jc-border-color, 15%);
+$jc-nav-tabs-link-active-border-color: $jc-theme-medium $jc-theme-medium $jc-body-bg;
+
+// Dropdown
+$jc-dropdown-toggle-bg: $jc-black;
+$jc-dropdown-toggle-border: $jc-border-color;
+
+// Tables
+$jc-facts-table-th-bg: $jc-theme-dark;
+$jc-facts-table-td-bg: $jc-theme-darker;
+$jc-facts-table-link-color: darken($jc-body-color, 10%);
+$jc-facts-table-link-hover-color: $jc-primary;
+
+$jc-markdown-table-td-bg: $jc-theme-darker;
+
+// Datatables
+$jc-page-item-hover-bg: $jc-theme-medium-dark;
+$jc-page-item-disabled-bg: darken($jc-theme-medium-dark, 10%);
+
+// Cards
+$jc-card-bg: $jc-theme-darker;
+
+// Forms
+$jc-page-options-bg: lighten($jc-theme-dark, 5%);
+
+$jc-input-bg: $jc-theme-darker;
+$jc-input-disabled-bg: $jc-theme-medium-dark;
+$jc-input-color: darken($jc-body-color, 5%);
+$jc-input-border-color: lighten($jc-theme-medium-dark, 10%);
+$jc-input-group-addon-bg: $jc-black;
+
+// Modals
+$jc-modal-header-bg: $jc-theme-darker;
+$jc-modal-content-bg: $jc-body-bg;
+
+// Buttons
+$jc-btn-os-color: $jc-theme-medium;
+
+// Chart boxes etc.
+$jc-male-bg: darken($jc-theme-dark, 5%);
+$jc-female-bg: lighten($jc-theme-dark, 5%);
+$jc-unknown-bg: lighten($jc-female-bg, 10%);
+$jc-male-border:lighten($jc-male-bg, 30%);
+$jc-female-border:lighten($jc-female-bg, 30%);
+$jc-unknown-border:lighten($jc-unknown-bg, 30%);
+
+$jc-interactive-chart-box-shadow: $jc-theme-darker;
+$jc-interactive-chart-box-border-color: $jc-border-color;
+
+// Miscellaneous
+$jc-initial-active: $jc-red;
+
+// Footer
+$jc-footer-bg: $jc-theme-medium-dark;
+
+// Icon colors
+$jc-icon-color: $jc-yellow-light;
+$jc-icon-red-color: $jc-primary;
+
+// custom modules (Fancy Imagebar)
+$jc-fancy-imagebar-border-color: $jc-theme-light;
+$jc-fancy-imagebar-border-width: 3px;

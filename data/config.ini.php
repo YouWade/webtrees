@@ -1,0 +1,10 @@
+; <?php return; ?> DO NOT DELETE THIS LINE
+dbtype="mysql"
+dbhost="db"
+dbport="3306"
+dbuser="webtrees"
+dbpass="webtrees_password"
+dbname="webtrees"
+tblpfx="wt_"
+base_url="https://6ac2-114-43-206-148.ngrok-free.app"
+rewrite_urls="1"

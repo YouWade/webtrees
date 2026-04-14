@@ -1,0 +1,72 @@
+/** JustLight Theme - Specific pages - Tabs */
+.nav-tabs {
+    .nav-link {
+        @include jc-theme-gradient-secondary();
+        @include jc-border;
+
+        &.active {
+            @include jc-theme-gradient-primary();
+        }
+
+        &.text-muted {
+            background: $jc-nav-tabs-muted-bg;
+
+            &:hover {
+                background: $jc-nav-tabs-muted-hover-bg;
+            }
+
+            .wt-page-content & {
+                display: none;
+            }
+        }
+
+        @include media-breakpoint-down(lg) {
+            border: none;
+            padding: .5rem;
+
+            &,
+            &.active,
+            &.active:hover,
+            &:hover {
+                background: transparent;
+                color: $body-color;
+            }
+
+            &:hover {
+                color: $jc-primary;
+            }
+
+            &.active {
+                background: $jc-theme-lightest;
+                @include jc-border($_side: 'left');
+                @include jc-border($_side: 'top');
+                @include jc-border($_side: 'right');
+            }
+
+            &.active:hover {
+                background: $jc-theme-lighter;
+            }
+
+            &.text-muted {
+                display: none;
+            }
+        }
+    }
+
+}
+
+/** Special tabs */
+.wt-tab-album {
+    figcaption {
+        @extend .text-truncate;
+        font-size: $jc-font-size-xs;
+
+        a {
+            color: $body-color;
+        }
+    }
+}
+
+.wt-tab-stories {
+    text-align: justify;
+}
